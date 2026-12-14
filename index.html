@@ -1,19 +1,279 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="./favicon.ico" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="the0wl Studio Code"
-    />
-    <title>the0wl Studio Code</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelvin Seibt — Engenheiro de Software Full Stack</title>
+  <meta name="description" content="Engenheiro de Software Full Stack com mais de 9 anos construindo ERPs e sistemas corporativos. Lidera a modernização de um ERP para web, usado por mais de 400 pessoas, e cria agentes de IA em produção.">
+  <meta property="og:title" content="Kelvin Seibt — Engenheiro de Software Full Stack">
+  <meta property="og:description" content="9+ anos construindo sistemas corporativos. Hoje lidera a migração de um ERP para web e cria agentes de IA em produção.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#070b14">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#topo">KS<span>.</span></a>
+  <nav aria-label="Seções">
+    <a href="#resumo">Resumo</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#competencias">Competências</a>
+    <a href="#tecnico">Time técnico</a>
+    <a class="btn btn-small magnetic" href="assets/Curriculo-Kelvin-Seibt.pdf" download>Currículo PDF</a>
+  </nav>
+</header>
+
+<main id="topo">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <p class="kicker" data-hero>Venâncio Aires, RS · Brasil</p>
+      <h1 id="nome" aria-label="Kelvin Isael Seibt">Kelvin Isael Seibt</h1>
+      <p class="role" data-hero>Engenheiro de Software Full Stack</p>
+      <p class="lead" data-hero>
+        Há mais de 9 anos transformo processos de empresas em sistemas que funcionam.
+        Hoje <strong>lidero a modernização de um ERP</strong> usado por mais de 400 pessoas,
+        <strong>coordeno 2 desenvolvedores</strong> e crio <strong>agentes de IA</strong> que já rodam em produção.
+      </p>
+      <div class="actions" data-hero>
+        <a class="btn magnetic" href="assets/Curriculo-Kelvin-Seibt.pdf" download>Baixar currículo (PDF)</a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/kelvin-seibt" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost magnetic" href="mailto:kelvin.seibt@gmail.com">Enviar e-mail</a>
+      </div>
+      <p class="legend" data-hero>
+        <i class="dot gold"></i> 3 módulos entregues
+        <i class="dot blue"></i> 15 em andamento
+        <span>· cada ponto é um módulo do ERP que estou migrando para a web</span>
+      </p>
+    </div>
+    <a class="scroll-hint" href="#resultados" aria-label="Rolar para baixo"><span></span></a>
+  </section>
+
+  <!-- Faixa de tecnologias -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>TypeScript</span><span>React</span><span>Node.js</span><span>NestJS</span><span>Prisma</span><span>Python</span>
+      <span>Claude API</span><span>RAG</span><span>LangChain</span><span>n8n</span><span>SQL Server</span><span>PostgreSQL</span>
+      <span>Docker</span><span>Kotlin</span><span>Delphi</span>
+      <span>TypeScript</span><span>React</span><span>Node.js</span><span>NestJS</span><span>Prisma</span><span>Python</span>
+      <span>Claude API</span><span>RAG</span><span>LangChain</span><span>n8n</span><span>SQL Server</span><span>PostgreSQL</span>
+      <span>Docker</span><span>Kotlin</span><span>Delphi</span>
+    </div>
+  </div>
+
+  <!-- Números -->
+  <section id="resultados" class="section" aria-labelledby="h-res">
+    <h2 id="h-res" class="sr">Resultados em números</h2>
+    <div class="stats">
+      <div class="stat" data-reveal><b data-count="9" data-suffix="+">9+</b><span>anos de experiência</span></div>
+      <div class="stat" data-reveal><b data-count="400" data-suffix="+">400+</b><span>usuários no ERP que modernizei</span></div>
+      <div class="stat" data-reveal><b data-count="11" data-suffix=" mil">11 mil</b><span>produtores usando meus apps de campo</span></div>
+      <div class="stat" data-reveal><b data-count="80" data-prefix="−" data-suffix="%">−80%</b><span>de chamados recorrentes do ERP</span></div>
+      <div class="stat" data-reveal><b data-count="10">10</b><span>contratações evitadas com automação e IA</span></div>
+    </div>
+  </section>
+
+  <!-- Resumo -->
+  <section id="resumo" class="section">
+    <p class="eyebrow" data-reveal>Em 30 segundos</p>
+    <h2 data-reveal>Sistema que resolve problema de verdade.</h2>
+    <div class="cards three">
+      <article class="card" data-reveal>
+        <h3>O que eu faço</h3>
+        <p>Projeto e construo sistemas completos, do levantamento com a área de negócio até o sistema no ar: telas, servidores, banco de dados e publicação.</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Onde sou mais forte</h3>
+        <p>Sistemas corporativos (ERP, fiscal, financeiro, estoque), modernização de sistemas antigos e automação com inteligência artificial.</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Como trabalho</h3>
+        <p>Converso com quem usa o sistema, traduzo a necessidade em solução e entrego em etapas. Já lidero pessoas e sei ensinar o que sei.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Destaques -->
+  <section class="section">
+    <p class="eyebrow" data-reveal>Destaques</p>
+    <h2 data-reveal>O que eu entreguei.</h2>
+    <div class="cards two">
+      <article class="card feature" data-reveal>
+        <span class="tag">Liderança</span>
+        <h3>Migração de um ERP desktop para web</h3>
+        <p>Lidero a troca de um sistema legado por uma plataforma moderna de 18 módulos. Já entreguei a base e os 3 primeiros módulos, e coordeno 2 desenvolvedores.</p>
+      </article>
+      <article class="card feature" data-reveal>
+        <span class="tag">Inteligência artificial</span>
+        <h3>Agentes de IA em produção</h3>
+        <p>Criei uma central de conhecimento que alimenta 3 agentes de IA e um assistente de WhatsApp que emite documentos fiscais. As automações evitaram 10 contratações e 2 contratos de software.</p>
+      </article>
+      <article class="card feature" data-reveal>
+        <span class="tag">Impacto no campo</span>
+        <h3>Apps Android para o campo</h3>
+        <p>Aplicativos usados por 11 mil produtores e 100 técnicos, no lugar do papel. O tempo de negociação com o produtor caiu 80%.</p>
+      </article>
+      <article class="card feature" data-reveal>
+        <span class="tag">Reconhecimento</span>
+        <h3>Prêmio de equipe na Nelogica</h3>
+        <p>Atuei em serviços de alta disponibilidade das plataformas de trading Profit, Vector e HUB3. A equipe venceu o Nelogica Awards do 1º trimestre de 2023.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Trajetória: rolagem horizontal fixa no desktop, vertical no celular -->
+  <section id="trajetoria" class="journey">
+    <div class="journey-pin">
+      <div class="journey-track">
+        <div class="journey-intro">
+          <p class="eyebrow">Trajetória</p>
+          <h2>De Delphi<br>a agentes de IA.</h2>
+          <p>Oito anos e meio de ERP e uma regra: aprender a stack que o problema pede. Role para acompanhar de 2017 até hoje.</p>
+        </div>
+
+        <article class="job">
+          <span class="year">2017</span>
+          <time>ago 2017 – dez 2022</time>
+          <h3>Desenvolvedor Full Stack</h3>
+          <p class="company">CantuStange Software · RS</p>
+          <p>Módulos do ERP Zada, usado por mais de 200 empresas: CRM, estoque, financeiro, fiscal e vendas externas. Apps mobile 30% mais rápidos.</p>
+          <p class="stack">Delphi · SQL Server · MySQL · Firebird</p>
+        </article>
+
+        <article class="job">
+          <span class="year">2022</span>
+          <time>dez 2022 – jul 2023</time>
+          <h3>Desenvolvedor Backend</h3>
+          <p class="company">Nelogica · Porto Alegre, RS (híbrido)</p>
+          <p>Serviços de alta disponibilidade para plataformas de trading usadas por milhares de clientes; segurança com autenticação em dois fatores.</p>
+          <p class="stack">Delphi · microsserviços · mensageria</p>
+        </article>
+
+        <article class="job">
+          <span class="year">2023</span>
+          <time>set 2023 – dez 2023</time>
+          <h3>Desenvolvedor Full Stack</h3>
+          <p class="company">Namastex Labs · Remoto</p>
+          <p>Plataforma MEG, a maior de competição e entretenimento de eSports da América Latina.</p>
+          <p class="stack">React · Next.js · Strapi · GraphQL · PostgreSQL</p>
+        </article>
+
+        <article class="job">
+          <span class="year">2024</span>
+          <time>mar 2024 – jan 2026</time>
+          <h3>Desenvolvedor Full Stack</h3>
+          <p class="company">CTA · Venâncio Aires, RS</p>
+          <p>Apps Android de campo, apps de depósito e embarque (rastreabilidade na fábrica) e sustentação do ERP corporativo.</p>
+          <p class="stack">Kotlin · Android · SQL Server · Delphi</p>
+        </article>
+
+        <article class="job now">
+          <span class="year">2026</span>
+          <time>jan 2026 – atual</time>
+          <h3>Analista de Sistemas</h3>
+          <p class="company">CTA · Venâncio Aires, RS</p>
+          <p>Liderança técnica da migração do ERP para web, central de IA e automações. Reduzi em 80% os chamados recorrentes do ERP.</p>
+          <p class="stack">TypeScript · React · NestJS · Prisma · Python · Claude API · n8n</p>
+        </article>
+      </div>
+      <div class="journey-bar" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <!-- Competências -->
+  <section id="competencias" class="section">
+    <p class="eyebrow" data-reveal>Competências</p>
+    <h2 data-reveal>Stack completa, do banco à tela.</h2>
+    <div class="skills">
+      <div data-reveal><h3>Linguagens</h3><p>TypeScript · JavaScript · Python · SQL · Kotlin · Delphi</p></div>
+      <div data-reveal><h3>Backend</h3><p>Node.js · NestJS · Fastify · Prisma · APIs REST · GraphQL · Microsserviços · Redis · OIDC</p></div>
+      <div data-reveal><h3>Frontend e mobile</h3><p>React · Next.js · TailwindCSS · Ant Design · Android (Kotlin)</p></div>
+      <div data-reveal><h3>IA e automação</h3><p>Agentes de IA · RAG · LangChain · Claude API · n8n · Claude Code</p></div>
+      <div data-reveal><h3>Bancos de dados</h3><p>SQL Server · PostgreSQL · MySQL · Firebird · SQLite · ChromaDB</p></div>
+      <div data-reveal><h3>DevOps e qualidade</h3><p>Docker · Linux · Git · GitHub Actions · Jenkins · Google Cloud · Jest · Vitest · Sentry</p></div>
+      <div data-reveal><h3>Gestão e método</h3><p>Liderança de equipe · Scrum · Kanban · Levantamento de requisitos · Documentação técnica</p></div>
+    </div>
+  </section>
+
+  <!-- Time técnico -->
+  <section id="tecnico" class="section">
+    <p class="eyebrow" data-reveal>Para o time técnico</p>
+    <h2 data-reveal>Decisões que valem uma conversa de engenharia.</h2>
+    <p class="intro" data-reveal>Tudo vem da minha experiência profissional; posso detalhar na entrevista.</p>
+    <div class="cards two">
+      <article class="card" data-reveal>
+        <h3>Plataforma web em monorepo</h3>
+        <p>Monólito modular com React + TypeScript e Node.js/NestJS, levando regras de negócio e SQL das telas do Delphi para APIs. Autenticação OIDC, Prisma e filas de jobs para relatórios.</p>
+        <p class="stack">React · NestJS · Prisma · OIDC · Jobs</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Central de RAGs</h3>
+        <p>Base de conhecimento que alimenta 3 agentes de IA em produção, com Claude API, Redis e ChromaDB. Também há agentes em n8n, Python e LangChain integrados ao WhatsApp.</p>
+        <p class="stack">Claude API · ChromaDB · Redis · LangChain · n8n</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Legado sem parar a operação</h3>
+        <p>Adaptação do back-end legado de TCP para APIs REST, convivendo com o ERP em Delphi e SQL Server. Análise de causa raiz que cortou 80% dos chamados recorrentes.</p>
+        <p class="stack">Delphi · SQL Server · REST · TCP</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Alta disponibilidade e segurança</h3>
+        <p>Na Nelogica: Gateway de API, 2FA, Proxy e Mensageria para escalar servidores de trading, com protocolos binários, métricas e rastreamento de falhas.</p>
+        <p class="stack">Microsserviços · Mensageria · 2FA · Clean Code · SOLID</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Entrega e produção</h3>
+        <p>Do requisito ao deploy: Docker, Linux, CI/CD com GitHub Actions e Jenkins, testes com Jest e Vitest, monitoramento com Sentry.</p>
+        <p class="stack">Docker · Jenkins · GitHub Actions · Vitest · Sentry</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Código aberto</h3>
+        <p>Meus repositórios públicos estão no GitHub.</p>
+        <p><a href="https://github.com/the0wl" target="_blank" rel="noopener">github.com/the0wl →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Formação -->
+  <section class="section">
+    <p class="eyebrow" data-reveal>Formação</p>
+    <h2 data-reveal>Estudo contínuo.</h2>
+    <div class="cards two">
+      <article class="card" data-reveal>
+        <h3>Formação</h3>
+        <p><strong>Bacharelado em Engenharia de Computação</strong><br>Unisc · 2017–2025</p>
+        <p><strong>Técnico em Informática</strong><br>IFSUL · 2013–2016</p>
+      </article>
+      <article class="card" data-reveal>
+        <h3>Certificações e idiomas</h3>
+        <p>EF SET English Certificate: 80/100 (C2)<br>Agentes de IA na Prática, iProcess (2026)<br>Engenharia de Prompt, Rocketseat (2025)<br>Architecting with Google Compute Engine, Coursera (2021)</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section contact">
+    <h2 data-reveal>Vamos conversar?</h2>
+    <p data-reveal>Respondo por e-mail ou LinkedIn. Se preferir, baixe o currículo e me chame quando houver uma vaga que faça sentido.</p>
+    <div class="actions center" data-reveal>
+      <a class="btn magnetic" href="mailto:kelvin.seibt@gmail.com">kelvin.seibt@gmail.com</a>
+      <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/kelvin-seibt" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost magnetic" href="https://github.com/the0wl" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">© <span id="ano"></span> Kelvin Isael Seibt · Venâncio Aires, RS</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="vendor/hero.min.js"></script>
+<script src="script.js"></script>
+</body>
 </html>
